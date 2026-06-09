@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Personal Portfolio Website",
+    "description": "A full-stack portfolio website to showcase skills, projects, and contact details.",
+    "tech": "HTML, CSS, JavaScript, Node.js, Express",
+    "link": "#"
+  },
+  {
+    "title": "Task Manager App",
+    "description": "A simple app for adding, editing, and deleting daily tasks.",
+    "tech": "JavaScript, Node.js",
+    "link": "#"
+  },
+  {
+    "title": "Weather Dashboard",
+    "description": "A responsive dashboard that displays weather information for any city.",
+    "tech": "HTML, CSS, API",
+    "link": "#"
+  }
+]
